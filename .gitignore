@@ -20,15 +20,8 @@ output/
 README.md
 run_app.bat
 run_pro.bat
-streamlit_story_factory.py
-streamlit_story_factory_pro.py
 *.n8n.json
 🟢 *.json
-
-# One-off episode-specific scripts
-*_ep01*.py
-*_ep02*.py
-generate_remaining_stills.py
 
 # OS / Editor artifacts
 .DS_Store
